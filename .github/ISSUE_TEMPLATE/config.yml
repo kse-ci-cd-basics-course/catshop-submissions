@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: A question about a lab
+    url: https://github.com/kse-ci-cd-basics-course/catshop-labs/discussions
+    about: Ask here rather than opening a submission.
